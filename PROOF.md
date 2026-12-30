@@ -286,12 +286,16 @@ zero-dimensional. ∎
   in {(x,y) : ρ(x,y) > 1} = ∅; if 2^{−i−1} < r ≤ 2^{−i} with i ≥ 1, then U_{i−1} contains the first set,
   and ρ ≤ 2 · 2^{−i} < 4r on U_{i−1}. We do not know if the condition is also sufficient, and we do not
   know if the groups are always zero-dimensional for these special metrics.
+  *Added later on 30 December 2026:* for the free group the condition is sufficient, see
+  [graev-free-group-criterion](https://github.com/m5991/graev-free-group-criterion).
 - *The uniformity does not decide the question.* By [E, Theorem 2] every clopen uniformity with a
   countable base on a Hausdorff space X is induced by a metric for which A(X) with the Graev metric is
   zero-dimensional. If X is not strongly zero-dimensional, then by Theorem 1 the same uniformity is also
   induced by a metric for which A(X) is not zero-dimensional. So for free Abelian groups the answer to the
   question depends on the metric and not only on the uniformity, for every such uniformity. We do not know
   if every such uniformity is also induced by a metric for which F(X) is zero-dimensional.
+  *Added later on 30 December 2026:* for the free group such a metric always exists, see
+  [graev-free-group-criterion](https://github.com/m5991/graev-free-group-criterion).
 
 ## 8. The Lean file
 
