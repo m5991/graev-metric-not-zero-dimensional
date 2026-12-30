@@ -286,7 +286,7 @@ zero-dimensional. ∎
   in {(x,y) : ρ(x,y) > 1} = ∅; if 2^{−i−1} < r ≤ 2^{−i} with i ≥ 1, then U_{i−1} contains the first set,
   and ρ ≤ 2 · 2^{−i} < 4r on U_{i−1}. We do not know if the condition is also sufficient, and we do not
   know if the groups are always zero-dimensional for these special metrics.
-  *Added later on 30 December 2026:* for the free group the condition is sufficient, see
+  *Added later on 30 December 2026:* the condition is sufficient, for both groups, see
   [graev-free-group-criterion](https://github.com/m5991/graev-free-group-criterion).
 - *The uniformity does not decide the question.* By [E, Theorem 2] every clopen uniformity with a
   countable base on a Hausdorff space X is induced by a metric for which A(X) with the Graev metric is
