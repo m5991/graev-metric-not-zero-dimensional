@@ -1,0 +1,6 @@
+Metrics with a clopen uniformity whose free groups with the Graev metric are not zero-dimensional
+
+The parts of the Lean file in the namespaces SelectionDimension and ZeroDimensionalGroup and
+the definition StronglyZeroDimensional are taken from
+https://github.com/m5991/closed-set-selection-positive-dimension and
+https://github.com/m5991/complete-space-in-zero-dimensional-group, Apache License, Version 2.0.

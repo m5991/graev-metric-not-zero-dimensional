@@ -1,0 +1,32 @@
+{
+  "export_file_path": "check/export.ndjson",
+  "use_stdin": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "pp_declars": [
+    "StronglyZeroDimensional",
+    "GraevCounterexample.total",
+    "GraevCounterexample.cost",
+    "GraevCounterexample.costs",
+    "GraevCounterexample.gnorm",
+    "GraevCounterexample.graevNorm",
+    "GraevCounterexample.Admissible",
+    "GraevCounterexample.freeNorm",
+    "GraevCounterexample.freeTopology",
+    "GraevCounterexample.freeBasis",
+    "GraevCounterexample.problem_1",
+    "GraevCounterexample.exists_metric_not_zeroDimensional",
+    "GraevCounterexample.stronglyZeroDimensional_tfae",
+    "GraevCounterexample.isTopologicalGroup_free",
+    "GraevCounterexample.nhds_one_free"
+  ],
+  "pp_output_path": "check/nanoda_statements.txt",
+  "pp_to_stdout": false,
+  "print_success_message": true
+}
